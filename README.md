@@ -1,8 +1,7 @@
 # Intelligent Courier Planning System (DAA Capstone Project)
-
-**Team Members:** Kamal Prajapati (Roll No: 2501660048) & Ajij Sharma (Roll No: 2501660020)  
+**Name: Ajij Sharma 
 **Language:** Python 3  
-**GitHub Repository:** https://github.com/Kamal088/intelligent-courier-planning-system  
+**GitHub Repository:** 
 
 An intelligent courier dispatch and delivery route planning system built in Python. Integrates **Merge Sort**, **Deadline-Aware 0/1 Knapsack Dynamic Programming**, **Validated Dijkstra's Shortest-Path Algorithm**, **Nearest-Neighbor TSP Approximation**, **Unreachable Location Detection**, **Deadline Feasibility Auditing**, and **10-Run Mean/Median Performance Benchmarking**.
 
