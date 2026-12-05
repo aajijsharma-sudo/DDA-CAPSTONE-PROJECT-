@@ -1,8 +1,8 @@
 # Live Demonstration Evidence & Verification Guide
 
-**Team Members:** Kamal Prajapati (2501660048) & Ajij Sharma (2501660020)  
+**Member:**  Ajij Sharma (2501660020)  
 **Project:** Intelligent Courier Planning System (DAA Capstone)  
-**Repository:** https://github.com/Kamal088/intelligent-courier-planning-system  
+**Repository:** https://github.com/aajijsharma-sudo/DDA-CAPSTONE-PROJECT-
 
 ---
 
