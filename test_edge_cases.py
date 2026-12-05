@@ -1,7 +1,6 @@
 """
 Automated Edge-Case & Validation Test Suite
-Authors : Kamal Prajapati (Roll No: 2501660048)
-          Ajij Sharma (Roll No: 2501660020)
+Author : Ajij Sharma (Roll No: 2501660020)
 
 Verifies all 4 critical algorithmic safeguards:
   Test 1: Deadline-aware Knapsack prioritizes 1-hour urgent parcel over 8-hour parcel.
