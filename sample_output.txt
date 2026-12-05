@@ -1,6 +1,6 @@
 ==============================================================================
          INTELLIGENT COURIER PLANNING SYSTEM - EXECUTION TRACE
-         Team: Kamal Prajapati (2501660048) & Ajij Sharma (2501660020)
+         Name: Ajij Sharma (2501660020)
          Input Source: sample_data.json | Urgency Scale: 60
 ==============================================================================
 
