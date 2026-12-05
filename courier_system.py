@@ -1,7 +1,6 @@
 """
 Intelligent Courier Planning System (DAA Capstone Project)
-Authors : Kamal Prajapati (Roll No: 2501660048)
-          Ajij Sharma (Roll No: 2501660020)
+Authors :Ajij Sharma (Roll No: 2501660020)
 
 Features & Engineering Safeguards:
   1. Dynamic Input Support: Load from JSON file (--json) or Interactive CLI (--interactive).
