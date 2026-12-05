@@ -1,7 +1,6 @@
 """
 Phase 4: Multi-Run Performance Testing, Mean/Median Benchmarking & Chart Generation
-Authors : Kamal Prajapati (Roll No: 2501660048)
-          Ajij Sharma (Roll No: 2501660020)
+Authors :Ajij Sharma (Roll No: 2501660020)
 
 Evaluates the Intelligent Courier Planning System across 5 dataset sizes using
 1 warm-up run + 10 timed runs per dataset, reporting BOTH Average (Mean) and
